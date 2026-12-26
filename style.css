@@ -1,6 +1,6 @@
 *{box-sizing:border-box}body{margin:0;font:15px Arial,sans-serif;background:#eee;color:#333}
 .demo{background:#b00;color:#fff;text-align:center;padding:4px;font-size:12px;font-weight:bold}
-.login{max-width:330px;margin:60px auto 40px;background:#fff;padding:30px;text-align:center;box-shadow:0 1px 6px #0003}
+.login{max-width:330px;margin:40px auto;background:#fff;padding:30px;text-align:center;box-shadow:0 1px 6px #0003}
 .logo-slot{margin:0 auto 8px;width:110px}
 .logo{width:110px;display:block;margin:0 auto}
 .logo-ph{display:none;width:110px;height:110px;border:2px dashed #999;border-radius:8px;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#777;margin:0 auto}
@@ -10,7 +10,6 @@
 .bar button#out{font-size:18px;opacity:.9}
 main{max-width:760px;margin:auto;background:#fff;min-height:100vh}
 h2,.bar{background:#05386b;color:#fff;margin:0;padding:12px;font-size:15px}
-.login{max-width:330px;margin:40px auto;background:#fff;padding:30px;text-align:center;box-shadow:0 1px 6px #0003}
 input,select{width:100%;padding:10px;margin:6px 0;border:1px solid #ccc;font-size:15px}
 input[type=checkbox]{width:auto;margin:0 6px}
 button{background:#05386b;color:#fff;border:0;padding:10px 16px;cursor:pointer}
@@ -24,8 +23,22 @@ footer{background:#05386b;color:#fff;padding:16px;font-size:13px}
 .reg{background:#e9ecf0;padding:10px}.card{background:#fff;border-radius:6px;padding:14px;margin-bottom:14px;box-shadow:0 2px 5px #0003}
 .card h3{color:#3a8488;border-left:6px solid #c73538;padding-left:8px}.reg th{background:#3a8488;color:#fff}.reg button{background:#3a8488}.reg button.red{background:#c73538}.reg button:disabled{background:#ccc}
 .radio input,.card input[type=radio]{width:auto;margin-right:6px}.center{text-align:center}
-.tkb{min-width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}.tkb th{background:#14507a;color:#fff;text-align:center;padding:6px 2px;font-size:12px}.tkb td{height:34px;background:#f6f6f6;vertical-align:top;padding:3px}
-.slot{border:1px dashed orange;background:#fff;text-align:center;padding:4px;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+/* Thời khóa biểu */
+.lich-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:0 10px}
+.lich-bar label{display:flex;align-items:center;gap:6px;flex:1;min-width:150px;font-weight:bold;font-size:13px;white-space:nowrap}
+.lich-bar select{border-radius:4px;background:#fff;padding:7px;font-size:13px}
+.lich-tabs{display:flex;border-bottom:1px solid #ddd;padding:0 6px;font-size:13px;font-weight:bold}
+.lich-tabs span{padding:10px 14px;cursor:pointer;color:#2a7ab9;border:1px solid transparent;margin-bottom:-1px}
+.lich-tabs span.on{color:#555;background:#fff;border-color:#ddd #ddd #fff;border-radius:4px 4px 0 0}
+.lich-note{background:#fdf8e4;color:#8a6d3b;border:1px solid #faebcc;border-radius:4px;margin:12px 8px;padding:12px 10px;font-size:13px;font-weight:bold}
+.lich-wrap{padding:0 8px 12px}
+.tkb{width:100%;table-layout:fixed;border-collapse:collapse}
+.tkb th,.tkb td{border:1px solid #c5d0da}
+.tkb th{background:#14507a;color:#fff;text-align:center;padding:8px 1px;font-size:12px}
+.tkb th.tiet{background:#d6e2ea;color:#3b2e83;font-weight:normal;font-size:13px}
+.tkb td{height:46px;background:#f6f6f6;vertical-align:top;padding:0}
+.slot{border:1px dashed orange;margin:6px 5%;padding:3px 2px;text-align:center;font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:480px){.tkb th{font-size:10px}.tkb th.tiet{font-size:11px}.slot{font-size:9px;line-height:1.35;margin:2px}}
 .note{background:#fff8e1;color:#8a6d3b;padding:10px}
 .avatar{display:block;margin:0 auto;width:150px;min-height:190px;background:#ddd;object-fit:cover}
 .img-slot{position:relative;margin:10px auto}
